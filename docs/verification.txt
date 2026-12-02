@@ -1,0 +1,5 @@
+$ test -f index.md && echo 'index.md present; the PR workflow runs after the repo exists (see docs/post-publish.txt)'
+
+index.md present; the PR workflow runs after the repo exists (see docs/post-publish.txt)
+
+[exit code 0]
