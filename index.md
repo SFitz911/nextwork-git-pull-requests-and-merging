@@ -1,3 +1,7 @@
 # Git Practice Page
 
 A small page I use to practise the GitHub pull request workflow.
+
+## Features
+- Lists the Git skills I practised
+- Links to each practice repo
