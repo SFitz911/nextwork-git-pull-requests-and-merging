@@ -1,0 +1,31 @@
+$ bash post-publish.sh
+
+Created issue #1
+Created issue #3
+
+--- issues ---
+3	OPEN	Add a contact section		2026-12-02T22:58:31Z
+1	CLOSED	Add a features section to the project page		2026-12-02T22:58:25Z
+
+--- pull requests ---
+4	Add contact section	feature/contact-section	MERGED	2026-12-02T22:58:30Z
+2	Add features section	feature/features-section	MERGED	2026-12-02T22:58:19Z
+
+--- main history ---
+* c160151 Add contact section (#4)
+*   a432caa Merge pull request #2 from SFitz911/feature/features-section
+|\  
+| * 309cda2 Add features section
+|/  
+* b67e652 Add pull request template
+* d0c9a1d NextWork learning project: Git Pull Requests and Merging
+remote: 
+remote: Create a pull request for 'feature/features-section' on GitHub by visiting:        
+remote:      https://github.com/SFitz911/nextwork-git-pull-requests-and-merging/pull/new/feature/features-section        
+remote: 
+remote: 
+remote: Create a pull request for 'feature/contact-section' on GitHub by visiting:        
+remote:      https://github.com/SFitz911/nextwork-git-pull-requests-and-merging/pull/new/feature/contact-section        
+remote: 
+
+[exit code 0]
