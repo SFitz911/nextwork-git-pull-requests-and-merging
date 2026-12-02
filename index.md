@@ -7,3 +7,4 @@ A small page I use to practise the GitHub pull request workflow.
 - Links to each practice repo
 
 ## Contact
+- GitHub: see my profile
