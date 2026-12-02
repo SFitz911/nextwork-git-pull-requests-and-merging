@@ -8,3 +8,4 @@ A small page I use to practise the GitHub pull request workflow.
 
 ## Contact
 - GitHub: see my profile
+- Questions: open an issue
