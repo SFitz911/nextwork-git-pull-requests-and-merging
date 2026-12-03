@@ -5,7 +5,7 @@
 **Category:** Learning › Git & GitHub  
 **Status:** ✅ Completed
 
-**Proof:** [my write-up of this project on NextWork](https://nextwork.ai/build_a_rag_api_with_fastapi_sfitz9111/docs/3ac00a14-cbfc-476a-9a2f-2d9b678880b9)
+**Proof:** Official NextWork write-up: [web](https://nextwork.ai/build_a_rag_api_with_fastapi_sfitz9111/docs/3ac00a14-cbfc-476a-9a2f-2d9b678880b9) · [PDF](proof/git-pull-requests-and-merging.pdf)
 
 ## Overview
 
