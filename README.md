@@ -7,6 +7,8 @@
 **Category:** Learning › Git & GitHub  
 **Status:** ✅ Completed. Two real Issues and two real Pull Requests on this repo, one merged with a merge commit and one squash-merged. Each PR closes its Issue.
 
+**Proof:** [my write-up of this project on NextWork](https://nextwork.ai/build_a_rag_api_with_fastapi_sfitz9111/docs/3ac00a14-cbfc-476a-9a2f-2d9b678880b9)
+
 ## Overview
 
 I followed a team-style GitHub workflow on this repository: plan the work in an Issue, build it on a feature branch, open a PR that says `Closes #N`, and merge it. The first PR used a merge commit and the second was squashed. Check the Issues and Pull requests tabs.
